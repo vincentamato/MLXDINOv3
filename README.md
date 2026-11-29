@@ -100,6 +100,8 @@ One more suite checks the real `dinov3-vits16-pretrain-lvd1689m` checkpoint end 
 ./mlx-run.sh Convert facebook/dinov3-vits16-pretrain-lvd1689m Tests/MLXDINOv3Tests/Resources
 ```
 
+`Scripts/make_reference_outputs.py` shows how those reference outputs were made and regenerates them.
+
 ## References
 
 - [DINOv3 paper](https://arxiv.org/abs/2508.10104)

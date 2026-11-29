@@ -44,7 +44,8 @@
   on random-weight models (plain and gated feed-forward layers, with and without register
   tokens, batches, non-square and non-patch-multiple inputs, half precision), loader rejection
   cases, `ImageProcessor` against Pillow, and the converter. `Scripts/make_test_fixtures.py`
-  regenerates the fixtures.
+  regenerates the fixtures. `Scripts/make_reference_outputs.py` regenerates the PyTorch
+  reference outputs used by the pretrained-checkpoint tests.
 - Documentation comments on the public API, `THIRD_PARTY_NOTICES.md`, and a CI workflow.
 
 ### Fixed
